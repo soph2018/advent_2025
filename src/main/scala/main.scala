@@ -30,8 +30,8 @@ def getSuperSecret(init: Int, tuples: List[(Char, Int)]): Int =
 
 @main
 def main(): Unit =
-  //val buffer = Source.fromFile("src/main/inputs/input.txt")
-  val buffer = Source.fromFile("src/main/inputs/input.txt")
+  //val buffer = Source.fromFile("src/main/inputs/day01/example.txt")
+  val buffer = Source.fromFile("src/main/inputs/day01/input.txt")
   val lines = buffer.getLines()
   val parsed = lines.map { code =>
     val dir = code.charAt(0)
